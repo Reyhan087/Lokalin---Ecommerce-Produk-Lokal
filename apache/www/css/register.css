@@ -1,0 +1,238 @@
+/* =========================================
+   REGISTER PAGE
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background-image: url(/assets/background.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+/* REGISTER CONTAINER */
+.register-container {
+    position: relative;
+    z-index: 2;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 20px;
+    padding: 50px 40px;
+    max-width: 450px;
+    width: 90%;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    animation: fadeInUp 0.6s ease;
+    margin: 20px;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TITLE */
+.register-title {
+    text-align: center;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 35px;
+}
+
+/* FORM */
+.form-group {
+    margin-bottom: 18px;
+}
+
+/* INPUT & SELECT */
+.form-control {
+    width: 100%;
+    padding: 10px 15px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 50px;
+    color: #e0e0e0;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.form-control::placeholder {
+    color: #e0e0e0;
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 1);
+    border-color: #e74c3c;
+    box-shadow: 0 0 10px rgba(231, 76, 60, 0.2);
+}
+
+/* SELECT DROPDOWN */
+select.form-control {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    padding-right: 40px;
+}
+
+select.form-control option {
+    background: #fff;
+    color: #333;
+    padding: 10px;
+}
+
+/* BUTTON REGISTER */
+.btn-register {
+    width: 100%;
+    padding: 10px 15px;
+    background: linear-gradient(135deg, #ff6b35, #f7931e);
+    border: none;
+    border-radius: 40px;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-register:hover {
+    background: linear-gradient(135deg, #f7931e, #ff6b35);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(255, 107, 53, 0.4);
+}
+
+/* FOOTER */
+.register-footer {
+    text-align: center;
+    margin-top: 10px;
+    color: white;
+    font-size: 0.9rem;
+}
+
+.register-footer span {
+    margin-right: 5px;
+}
+
+.register-footer a {
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.register-footer a:hover {
+    color: #0052a3;
+    text-decoration: underline;
+}
+
+/* BACK HOME */
+.back-home {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.back-home a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.back-home a:hover {
+    color: rgba(0, 0, 0, 0.8);
+}
+
+.back-home a i {
+    margin-right: 5px;
+}
+
+/* ALERT */
+.alert {
+    background: rgba(231, 76, 60, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    color: #fff;
+    backdrop-filter: blur(10px);
+}
+
+.alert-success {
+    background: rgba(46, 204, 113, 0.9);
+}
+
+/* RESPONSIVE */
+@media (max-width: 576px) {
+    .register-container {
+        padding: 40px 30px;
+        margin: 20px;
+    }
+    
+    .register-title {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+    
+    .form-control {
+        padding: 12px 18px;
+    }
+    
+    .btn-register {
+        padding: 12px;
+    }
+}
+
+/* AUTOFILL STYLING */
+.form-control:-webkit-autofill,
+.form-control:-webkit-autofill:hover,
+.form-control:-webkit-autofill:focus {
+    -webkit-text-fill-color: #333;
+    -webkit-box-shadow: 0 0 0px 1000px rgba(255, 255, 255, 0.9) inset;
+    transition: background-color 5000s ease-in-out 0s;
+}
